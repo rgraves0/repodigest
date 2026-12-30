@@ -69,7 +69,7 @@ https://git.techasia.eu.org/<owner>/<repo>/tree/<branch>
 Example:
 
 ```text
-https://git.techasia.eu.org/rgraves0/Project-CD
+https://github.com/rgraves0/SP-Bot
 ```
 
 ## Privacy & Security
